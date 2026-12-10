@@ -10,13 +10,13 @@
 <link href="resources/stylesheet.css" rel="stylesheet"/>
 <link href="resources/shared-styles.css" rel="stylesheet"/>
 <link href="resources/site-styles.css" rel="stylesheet"/>
-<link href="resources/content-only.css" rel="stylesheet"/>
+<link href="resources/content-only.css?v=20261210-2" rel="stylesheet"/>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
 <header class="site-header">
 <a class="site-name" href="index.html">Kaixuan Liu</a>
-<nav aria-label="Main navigation" class="nav-buttons"><a class="nav-button" href="index.html">Home</a><a class="nav-button" href="publications.html">Publications</a><a class="nav-button" href="research.html" aria-current="page">Research</a><a class="nav-button" href="projects.html">Projects</a>
+<nav aria-label="Main navigation" class="nav-buttons"><a class="nav-button" href="index.html">Home</a><a class="nav-button" href="research.html" aria-current="page">Research</a><a class="nav-button" href="projects.html">Projects</a><a class="nav-button" href="presentation.html">Presentation</a>
 
 <button aria-label="Switch to dark mode" aria-pressed="false" class="theme-toggle" id="theme-toggle" type="button"><svg aria-hidden="true" height="20" viewBox="0 0 24 24" width="20"><path d="M20.3 14.1A8.5 8.5 0 0 1 9.9 3.7 8.5 8.5 0 1 0 20.3 14.1Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"></path></svg></button>
 </nav>
@@ -46,10 +46,18 @@
 <div class="cv-project">
 <h2 class="papertitle">Development of a Low-Cost Force-Feedback Teleoperation System</h2>
 <p class="cv-description">As a senior member of <a href="https://jiaoloong.sjtu.edu.cn/zh-cn/">Team Jiaoloong</a>, I attended an informal discussion with <a href="https://www.dyna.co/">Dyna Robotics</a>, where I first learned about embodied AI and became interested in how such systems are built. I joined the <a href="https://www.mvig.org/">Machine Vision and Intelligence Group (MVIG)</a> under the supervision of <a href="https://scholar.google.com/citations?hl=en&amp;user=QZVQEWAAAAAJ">Prof. Cewu Lu</a> and <a href="https://scholar.google.com/citations?hl=en&amp;user=G5M9nYwAAAAJ">Prof. Chuan Wen</a>.</p>
-<p class="cv-description">In order to collect high-quality teleoperation data for contact-rich tasks, I reduced the I2RT YAM driver latency to 6 ms and designed a force-feedback controller with latency compensation. Currently, I am developing a manipulation policy that uses force feedback as an input to perform tasks requiring precise force control, such as LEGO brick assembly.</p>
-<div class="research-gallery lego-gallery" aria-label="LEGO brick assembly demonstrations">
-<figure class="cv-project-image"><img src="resources/lego0.png" alt="YAM picking up a brick" width="1125" height="2436" loading="lazy"/><figcaption>YAM picking up a brick.</figcaption></figure>
+<p class="cv-description">In order to collect high-quality teleoperation data for contact-rich tasks, I reduced the I2RT YAM driver latency to 6 ms and designed a force-feedback controller with latency compensation. I also designed and validated a 3D-printed quasi-direct-drive joint module with an 8:1 planetary gearbox. I plan to build a leader arm based on this force-transparent actuator. Currently, I am developing a manipulation policy that uses force feedback as an input to perform tasks requiring precise force control, such as LEGO brick assembly.</p>
+<div class="research-gallery lego-gallery" aria-label="Teleoperation and actuator development">
 <figure class="cv-project-image"><img src="resources/lego1.png" alt="YAM assembling the brick on a baseplate" width="1125" height="2436" loading="lazy"/><figcaption>YAM assembling the brick on a baseplate.</figcaption></figure>
+<figure class="cv-project-image">
+<div class="actuator-views">
+<img src="resources/joint-actuator-cad.png" alt="CAD model of the custom joint actuator" width="905" height="804" loading="lazy"/>
+<img src="resources/joint-actuator-gearbox.png" alt="Exploded side view of the 8:1 planetary gearbox" width="828" height="735" loading="lazy"/>
+<img src="resources/joint-actuator-exploded.png" alt="Exploded view of the actuator showing its planetary gearbox and motor" width="833" height="813" loading="lazy"/>
+<img class="actuator-prototype" src="resources/joint-actuator-prototype.jpg" alt="Assembled joint actuator with a blue 3D-printed housing" width="1080" height="1920" loading="lazy"/>
+</div>
+<figcaption>3D-printed custom joint actuator with an 8:1 planetary gearbox.</figcaption>
+</figure>
 </div>
 </div>
 </article>

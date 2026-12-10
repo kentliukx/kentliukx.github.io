@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Research and robotics highlights by Kaixuan Liu, featuring Team Jiaoloong, quadrupedal ladder climbing, and force-feedback teleoperation demonstrations." name="description"/>
+<meta content="#ffffff" name="theme-color"/>
+<title>Presentation | Kaixuan Liu</title>
+<link href="resources/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="resources/stylesheet.css" rel="stylesheet"/>
+<link href="resources/shared-styles.css" rel="stylesheet"/>
+<link href="resources/site-styles.css" rel="stylesheet"/>
+<link href="resources/content-only.css?v=20261210-2" rel="stylesheet"/>
+<link href="resources/presentation.css" rel="stylesheet"/>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+<a class="site-name" href="index.html">Kaixuan Liu</a>
+<nav aria-label="Main navigation" class="nav-buttons"><a class="nav-button" href="index.html">Home</a><a class="nav-button" href="research.html">Research</a><a class="nav-button" href="projects.html">Projects</a><a class="nav-button" href="presentation.html" aria-current="page">Presentation</a>
+
+<button aria-label="Switch to dark mode" aria-pressed="false" class="theme-toggle" id="theme-toggle" type="button"><svg aria-hidden="true" height="20" viewBox="0 0 24 24" width="20"><path d="M20.3 14.1A8.5 8.5 0 0 1 9.9 3.7 8.5 8.5 0 1 0 20.3 14.1Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"></path></svg></button>
+</nav>
+</header>
+<main class="page-shell main-content-wrapper presentation-page" id="main-content">
+<h1 class="page-title">Research &amp; Robotics Highlights</h1>
+<p class="presentation-intro">A short introduction to my research and robotics projects, with video demonstrations.</p>
+<section class="presentation-player" data-presentation tabindex="0" aria-label="Research and robotics presentation">
+<div class="presentation-stage">
+<article class="presentation-slide" id="slide-1" data-title="About me" aria-labelledby="slide-1-title" hidden>
+<h2 class="slide-transcript" id="slide-1-title">About me</h2>
+<img class="presentation-slide-image" src="resources/presentation/slide-1.webp" alt="" width="1920" height="1080"/>
+<div class="slide-transcript">
+<p>Kaixuan (Kent) Liu 刘凯暄</p>
+<p>Junior at Shanghai Jiao Tong University</p>
+<p>B.Eng. in Mechanical Engineering, Zhiyuan Honors Program</p>
+<p>GPA: 3.75/4, Class Rank: 8/61</p>
+<p>Research Interests: robot learning, robotic systems</p>
+<p>Hobbies: harmonica, mountain biking</p>
+</div>
+</article>
+<article class="presentation-slide" id="slide-2" data-title="Robotics with Team Jiaoloong" aria-labelledby="slide-2-title">
+<h2 class="slide-transcript" id="slide-2-title">Robotics with Team Jiaoloong</h2>
+<img class="presentation-slide-image" src="resources/presentation/slide-2.webp" alt="" width="1920" height="1080"/>
+<div class="slide-transcript">
+<p>Automated Ore Block Retrieval with Chassis Spinning</p>
+<p>On-site Debugging </p>
+<p>Electrical Wiring</p>
+<p>Impedance Control for Energy Unit Assembly</p>
+<p>Wearable IMU-Based Custom Controller for Teleoperation</p>
+<p>National Champion, RoboMaster University Championship 2025</p>
+</div>
+<div class="presentation-video" style="left:4.23777%;top:17.02959%;width:41.76896%;height:41.95249%;">
+<video controls playsinline preload="none" aria-label="Engineer robot retrieving an ore block with its chassis spinning" poster="resources/presentation/media1-poster.webp" src="resources/presentation/media1.mp4">Your browser does not support embedded video. <a href="resources/presentation/media1.mp4">Open video</a>.</video>
+<a class="video-fallback" href="resources/presentation/media1.mp4" hidden>Open video</a>
+</div>
+<div class="presentation-video" style="left:72.38305%;top:17.02959%;width:23.05317%;height:66.12855%;">
+<video controls playsinline preload="none" aria-label="Impedance control for energy unit assembly" poster="resources/presentation/media2-poster.webp" src="resources/presentation/media2.mp4">Your browser does not support embedded video. <a href="resources/presentation/media2.mp4">Open video</a>.</video>
+<a class="video-fallback" href="resources/presentation/media2.mp4" hidden>Open video</a>
+</div>
+<div class="presentation-video" style="left:47.68651%;top:17.02959%;width:23.05318%;height:66.12855%;">
+<video controls playsinline preload="none" aria-label="Wearable IMU-based controller for teleoperation" poster="resources/presentation/media3-poster.webp" src="resources/presentation/media3.mp4">Your browser does not support embedded video. <a href="resources/presentation/media3.mp4">Open video</a>.</video>
+<a class="video-fallback" href="resources/presentation/media3.mp4" hidden>Open video</a>
+</div>
+</article>
+<article class="presentation-slide" id="slide-3" data-title="Adaptive Quadrupedal Ladder Climbing" aria-labelledby="slide-3-title" hidden>
+<h2 class="slide-transcript" id="slide-3-title">Adaptive Quadrupedal Ladder Climbing</h2>
+<img class="presentation-slide-image" src="resources/presentation/slide-3.webp" alt="" width="1920" height="1080"/>
+<div class="slide-transcript">
+<p>Problem: </p>
+<p>Insure contact outside FOV</p>
+<p>Unknown ladder parameters</p>
+<p>Method 1: Contact-sensing end effector</p>
+<p>Result: Overall 82.5% success rate at different inclinations and rung spacings</p>
+<p>Method 2: RL-based control policy explicitly estimating privileged state and ladder information</p>
+<p>Unitree Go2 for Deployment</p>
+</div>
+<div class="presentation-video" style="left:36.40744%;top:70.21845%;width:59.86171%;height:20.41091%;">
+<video controls playsinline preload="none" aria-label="Unitree Go2 climbing ladders with different inclinations and rung spacings" poster="resources/presentation/media4-poster.webp" src="resources/presentation/media4.mp4">Your browser does not support embedded video. <a href="resources/presentation/media4.mp4">Open video</a>.</video>
+<a class="video-fallback" href="resources/presentation/media4.mp4" hidden>Open video</a>
+</div>
+</article>
+<article class="presentation-slide" id="slide-4" data-title="Teleoperation System with Force-Feedback" aria-labelledby="slide-4-title" hidden>
+<h2 class="slide-transcript" id="slide-4-title">Teleoperation System with Force-Feedback</h2>
+<img class="presentation-slide-image" src="resources/presentation/slide-4.webp" alt="" width="1920" height="1080"/>
+<div class="slide-transcript">
+<p>LEGO Brick Assembly Demonstration with RDP</p>
+<p>3D-Printed Custom Joint Actuator with an 8:1 Planetary Gearbox</p>
+</div>
+<div class="presentation-video" style="left:14.83163%;top:16.96759%;width:21.05816%;height:66.06481%;">
+<video controls playsinline preload="none" aria-label="LEGO brick assembly using the force-feedback teleoperation system" poster="resources/presentation/media5-poster.webp" src="resources/presentation/media5.mp4">Your browser does not support embedded video. <a href="resources/presentation/media5.mp4">Open video</a>.</video>
+<a class="video-fallback" href="resources/presentation/media5.mp4" hidden>Open video</a>
+</div>
+</article>
+</div>
+<div class="presentation-controls">
+<button type="button" data-previous>Previous</button>
+<p class="presentation-count" data-slide-count aria-live="polite" aria-atomic="true">2 / 4</p>
+<button type="button" data-next>Next</button>
+<button type="button" data-fullscreen aria-pressed="false" hidden>Fullscreen</button>
+</div>
+<p class="presentation-caption" data-slide-caption aria-live="polite" aria-atomic="true">Robotics with Team Jiaoloong</p>
+<nav class="presentation-picker" aria-label="Choose a slide">
+<button type="button" data-slide="0" aria-controls="slide-1">About me</button>
+<button type="button" data-slide="1" aria-controls="slide-2" aria-current="true">Team Jiaoloong</button>
+<button type="button" data-slide="2" aria-controls="slide-3">Ladder climbing</button>
+<button type="button" data-slide="3" aria-controls="slide-4">Force feedback</button>
+</nav>
+</section>
+<noscript><p>Enable JavaScript to browse the presentation.</p></noscript>
+</main>
+<footer class="site-footer"><div class="page-shell-footer"><p class="footer-copyright">© 2026 <a href="index.html">Kaixuan Liu</a> · <a href="https://github.com/Arvid-pku/Academic-Homepage-Template">Arvid template</a></p><nav class="footer-social" aria-label="Footer links"><a href="mailto:kentliukx@sjtu.edu.cn">Email</a><a href="resources/Kaixuan_Liu_CV.pdf" download="Kaixuan_Liu_CV.pdf">CV</a><a href="https://github.com/kentliukx">GitHub</a></nav></div></footer>
+<script src="resources/site.js"></script>
+<script src="resources/presentation.js"></script>
+</body>
+</html>
